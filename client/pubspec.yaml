@@ -29,11 +29,11 @@ dependencies:
   cupertino_icons: ^1.0.8
 
   # HTTP client — one implementation across android/ios/web/desktop.
-  http: ^1.2.2
+  http: ^1.7.0
 
   # State management. Deliberately small: the client is a renderer for server
   # state, not an application with its own domain logic.
-  provider: ^6.1.2
+  provider: ^6.1.6
 
   # Local cache for offline-first reads and the queued-write outbox. Available
   # on every target including web.
