@@ -29,11 +29,11 @@ dependencies:
   cupertino_icons: ^1.0.8
 
   # HTTP client — one implementation across android/ios/web/desktop.
-  http: ^1.2.2
+  http: ^1.7.0
 
   # State management. Deliberately small: the client is a renderer for server
   # state, not an application with its own domain logic.
-  provider: ^6.1.2
+  provider: ^6.1.6
 
   # Local cache for offline-first reads and the queued-write outbox. Available
   # on every target including web.
@@ -42,7 +42,7 @@ dependencies:
   # Backups: write a bundle to a real file and hand it to the platform's share
   # sheet. Without these the download could only land in app-private storage,
   # where the admin has no way to reach it — a download in name only.
-  path_provider: ^2.1.0
+  path_provider: ^2.1.7
   share_plus: ^10.0.0
   flutter_secure_storage: ^10.3.4
 
